@@ -500,13 +500,13 @@ img { display: block; }
   font-size: 19px;
 }
 
-.legal-links {
+.footer-links {
   display: flex;
   flex-wrap: wrap;
   gap: 4px 22px;
 }
 
-.legal-links a {
+.footer-links a {
   display: inline-flex;
   min-height: 44px;
   align-items: center;
@@ -514,16 +514,16 @@ img { display: block; }
   text-decoration: none;
 }
 
-.legal-links a:hover, .legal-links a[aria-current="page"] { color: var(--green); }
+.footer-links a:hover, .footer-links a[aria-current="page"] { color: var(--green); }
 
 .footer-inner small { font-size: 13px; }
 
-.legal-page {
+.info-page {
   max-width: 740px;
   padding-block: 54px 86px;
 }
 
-.legal-page h1 {
+.info-page h1 {
   margin-top: 20px;
   font-size: clamp(42px, 7vw, 70px);
   line-height: 1.04;
@@ -535,23 +535,23 @@ img { display: block; }
   color: var(--muted);
 }
 
-.legal-copy {
+.info-copy {
   margin-top: 32px;
   padding-top: 30px;
   border-top: 1px solid var(--border);
   line-height: 1.65;
 }
 
-.legal-copy h2 {
+.info-copy h2 {
   margin-bottom: 7px;
   font-size: 21px;
   line-height: 1.35;
   letter-spacing: -.025em;
 }
 
-.legal-copy p { color: var(--muted); }
-.legal-copy p + h2 { margin-top: 28px; }
-.legal-copy a { color: var(--green); text-underline-offset: .2em; }
+.info-copy p { color: var(--muted); }
+.info-copy p + h2 { margin-top: 28px; }
+.info-copy a { color: var(--green); text-underline-offset: .2em; }
 
 .legal-note {
   margin-top: 32px;

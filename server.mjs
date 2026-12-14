@@ -5,6 +5,7 @@ const routes = new Map([
   ['/', ['index.html', 'text/html; charset=utf-8']],
   ['/privacy', ['privacy.html', 'text/html; charset=utf-8']],
   ['/terms', ['terms.html', 'text/html; charset=utf-8']],
+  ['/support', ['support.html', 'text/html; charset=utf-8']],
   ['/assets/site.css', ['assets/site.css', 'text/css; charset=utf-8']],
   ['/assets/queueup-logo.png', ['assets/queueup-logo.png', 'image/png']],
   ['/assets/app-current-round.webp', ['assets/app-current-round.webp', 'image/webp']],
